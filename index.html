@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Suraj Chavan | Senior Software Engineer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="logo">SC</span>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+      <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-avatar">SC</div>
+      <p class="hero-tag">👋 Hello, I'm</p>
+      <h1>Suraj Chavan</h1>
+      <h2>Senior Software Engineer</h2>
+      <p class="hero-sub">Java Backend Developer · Microservices · Spring Boot · REST APIs</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get In Touch</a>
+        <a href="#projects" class="btn-outline">View Projects</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/suraj-u-chavan" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:surajchavan2325@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+918600756597"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll"><a href="#about"><i class="fas fa-chevron-down"></i></a></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Experienced <strong>Java Backend Developer</strong> with expertise in designing and implementing
+            scalable systems using <strong>Spring Framework</strong> (Spring Boot, Spring MVC), <strong>JPA</strong>,
+            and <strong>Hibernate</strong>. Proficient in <strong>MySQL</strong> for database management,
+            <strong>JUnit</strong> for unit testing, and <strong>Git</strong> for version control.
+          </p>
+          <p>
+            Specialized in <strong>microservices architectures</strong>, building RESTful APIs, integrating
+            third-party services, and optimizing performance. Experienced in <strong>production support</strong>,
+            resolving live issues, and implementing preventive measures. Known for problem-solving, clean code
+            practices, and delivering solutions in <strong>Agile</strong> environments.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span>3+</span><p>Years Experience</p></div>
+            <div class="stat"><span>3+</span><p>Projects Delivered</p></div>
+            <div class="stat"><span>50%</span><p>Faster Time-to-Market</p></div>
+            <div class="stat"><span>20%</span><p>Exceeded Project Goals</p></div>
+          </div>
+        </div>
+        <div class="about-info">
+          <h3>Quick Info</h3>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Andheri, Mumbai - 400059</li>
+            <li><i class="fas fa-phone"></i> +91 8600756597</li>
+            <li><i class="fas fa-envelope"></i> surajchavan2325@gmail.com</li>
+            <li><i class="fab fa-github"></i> <a href="https://github.com/suraj-u-chavan" target="_blank">github.com/suraj-u-chavan</a></li>
+            <li><i class="fas fa-briefcase"></i> Open to Opportunities</li>
+            <li><i class="fas fa-language"></i> English, Hindi, Marathi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills & Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fab fa-java"></i>
+          <h3>Languages</h3>
+          <div class="tags"><span>Java</span><span>HTML</span><span>JavaScript</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-leaf"></i>
+          <h3>Frameworks</h3>
+          <div class="tags"><span>Spring Boot</span><span>Spring MVC</span><span>JUnit</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-database"></i>
+          <h3>Database</h3>
+          <div class="tags"><span>MySQL</span><span>JPA</span><span>Hibernate</span><span>Oracle</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-network-wired"></i>
+          <h3>Architecture</h3>
+          <div class="tags"><span>Microservices</span><span>REST API</span><span>Monolithic</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-globe"></i>
+          <h3>Web Technologies</h3>
+          <div class="tags"><span>JSP</span><span>HTML</span><span>JS</span><span>jQuery</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-tools"></i>
+          <h3>Tools & DevOps</h3>
+          <div class="tags"><span>Maven</span><span>Git</span><span>Jenkins</span><span>Postman</span><span>SonarQube</span><span>Putty</span><span>WinSCP</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-sync-alt"></i>
+          <h3>Methodologies</h3>
+          <div class="tags"><span>Agile</span><span>Scrum</span></div>
+        </div>
+        <div class="skill-card">
+          <i class="fas fa-shield-alt"></i>
+          <h3>Security & Compliance</h3>
+          <div class="tags"><span>SSL Encryption</span><span>PCI-DSS</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Senior Software Engineer</h3>
+              <span class="badge">2021 – Present</span>
+            </div>
+            <p class="company"><i class="fas fa-building"></i> NTT DATA Payment Services India</p>
+            <ul>
+              <li>Designed and implemented microservices-based applications with <strong>Spring Boot</strong> and <strong>Spring MVC</strong>.</li>
+              <li>Built dynamic web pages with <strong>JSP, HTML</strong>, and <strong>JavaScript</strong>.</li>
+              <li>Developed and maintained database schemas and queries with <strong>JPA, Hibernate</strong> and <strong>MySQL</strong>.</li>
+              <li>Created and integrated <strong>RESTful APIs</strong> for backend-frontend communication.</li>
+              <li>Optimized backend processes through performance tuning and integrated <strong>third-party services and APIs</strong>.</li>
+              <li>Led migration from <strong>monolithic</strong> to <strong>microservices</strong> architecture.</li>
+              <li>Developed <strong>reusable code libraries</strong> and used Git for version control in an Agile environment.</li>
+              <li>Ensured code quality using <strong>JUnit</strong> for unit testing.</li>
+              <li>Exceeded project goals by <strong>20%</strong> and reduced time-to-market by <strong>50%</strong>.</li>
+              <li>Improved system reliability and ensured seamless integration of microservices.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-credit-card"></i></div>
+          <h3>Payment Page Service</h3>
+          <span class="project-date">Aug 2022 – Present</span>
+          <p>Developed and maintained a secure payment page for merchants using Java and JSP, with SSL encryption and PCI-DSS compliance, and performed unit testing using JUnit.</p>
+          <div class="tags"><span>Java</span><span>JSP</span><span>SSL</span><span>PCI-DSS</span><span>JUnit</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Wrapper Services</h3>
+          <span class="project-date">Dec 2021 – Present</span>
+          <p>Created microservices-based wrapper services, developed RESTful APIs, integrated external systems, and ensured performance, scalability, and reliability.</p>
+          <div class="tags"><span>Microservices</span><span>REST API</span><span>Spring Boot</span><span>Java</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon"><i class="fas fa-bolt"></i></div>
+          <h3>BBPS Integration</h3>
+          <span class="project-date">Mar 2023 – Dec 2023</span>
+          <p>Integrated BBPS for utility payments, designed microservices architecture, developed secure REST APIs, and optimized MySQL/Oracle for high-performance transaction processing. Conducted thorough unit and integration testing.</p>
+          <div class="tags"><span>BBPS</span><span>Microservices</span><span>MySQL</span><span>Oracle</span><span>REST API</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-grid">
+        <div class="edu-card highlight">
+          <i class="fas fa-graduation-cap"></i>
+          <h3>PG-DAC</h3>
+          <p>CDAC, Juhu, Mumbai</p>
+          <span>2021</span>
+        </div>
+        <div class="edu-card highlight">
+          <i class="fas fa-university"></i>
+          <h3>Bachelor of Engineering (BE)</h3>
+          <p>M S BIDVE, Latur</p>
+          <span>2016 – 2020</span>
+        </div>
+        <div class="edu-card">
+          <i class="fas fa-tools"></i>
+          <h3>Diploma</h3>
+          <p>VAPM, Almala, Latur</p>
+          <span>2014 – 2016</span>
+        </div>
+        <div class="edu-card">
+          <i class="fas fa-school"></i>
+          <h3>HSC</h3>
+          <p>Maharashtra State Board</p>
+          <span>2013 – 2014</span>
+        </div>
+        <div class="edu-card">
+          <i class="fas fa-book"></i>
+          <h3>SSC</h3>
+          <p>Maharashtra State Board</p>
+          <span>2011 – 2012</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <div class="container">
+      <h2 class="section-title">Achievements</h2>
+      <div class="achievement-card">
+        <div class="ach-icon"><i class="fas fa-trophy"></i></div>
+        <div>
+          <h3>Best Performance Award</h3>
+          <p>Awarded for exceptional performance in delivering high-quality solutions, enhancing system efficiency, and driving significant project successes at NTT DATA Payment Services India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-sub">I'm currently open to new opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:surajchavan2325@gmail.com">
+          <i class="fas fa-envelope"></i>
+          <h3>Email</h3>
+          <p>surajchavan2325@gmail.com</p>
+        </a>
+        <a class="contact-card" href="tel:+918600756597">
+          <i class="fas fa-phone"></i>
+          <h3>Phone</h3>
+          <p>+91 8600756597</p>
+        </a>
+        <a class="contact-card" href="https://github.com/suraj-u-chavan" target="_blank">
+          <i class="fab fa-github"></i>
+          <h3>GitHub</h3>
+          <p>suraj-u-chavan</p>
+        </a>
+        <a class="contact-card" href="#">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3>Location</h3>
+          <p>Andheri, Mumbai - 400059</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & Built by <strong>Suraj Chavan</strong> · <a href="https://github.com/suraj-u-chavan" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script>
+    // Sticky nav shadow
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // Smooth scroll active link highlight
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('nav ul a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 80) current = s.id; });
+      navLinks.forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.skill-card, .project-card, .edu-card, .timeline-item, .contact-card').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
